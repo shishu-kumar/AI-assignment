@@ -1,0 +1,93 @@
+[
+  {
+    "claim_id": "1",
+    "claim": "My car was hit while parked outside my house. The other driver left without informing me and I need compensation urgently.",
+    "classification": {
+      "claim_type": "motor",
+      "tone": "urgent",
+      "legal_action": "yes"
+    }
+  },
+  {
+    "claim_id": "2",
+    "claim": "A pipe burst in my kitchen causing water damage to the cabinets and floor. Please process the claim at your earliest convenience.",
+    "classification": {
+      "claim_type": "property",
+      "tone": "calm",
+      "legal_action": "no"
+    }
+  },
+  {
+    "claim_id": "3",
+    "claim": "I disagree with your decision. If this is not resolved",
+    "classification": {
+      "claim_type": "unknown",
+      "tone": "frustrated",
+      "legal_action": "yes"
+    }
+  },
+  {
+    "claim_id": "4",
+    "claim": "Someone damaged my boundary wall during construction next door. I want this fixed as soon as possible.",
+    "classification": {
+      "claim_type": "property",
+      "tone": "urgent",
+      "legal_action": "no"
+    }
+  },
+  {
+    "claim_id": "5",
+    "claim": "My bike slipped on a wet road and got damaged. I am okay but need repair support.",
+    "classification": {
+      "claim_type": "motor",
+      "tone": "calm",
+      "legal_action": "no"
+    }
+  },
+  {
+    "claim_id": "6",
+    "claim": "The fire in my warehouse destroyed goods worth lakhs. This is extremely urgent and I need immediate assistance.",
+    "classification": {
+      "claim_type": "property",
+      "tone": "urgent",
+      "legal_action": "no"
+    }
+  },
+  {
+    "claim_id": "7",
+    "claim": "I think my neighbor might have caused damage to my fence but I'm not fully sure.",
+    "classification": {
+      "claim_type": "property",
+      "tone": "calm",
+      "legal_action": "no"
+    }
+  },
+  {
+    "claim_id": "8",
+    "claim": "My medical bills after the accident are too high. I expect reimbursement quickly or I will escalate this legally.",
+    "classification": {
+      "claim_type": "liability",
+      "tone": "urgent",
+      "legal_action": "yes"
+    }
+  },
+  {
+    "claim_id": "9",
+    "claim": "Water leakage in bathroom ceiling has ruined paint and electrical fittings.",
+    "classification": {
+      "claim_type": "property",
+      "tone": "calm",
+      "legal_action": "no"
+    },
+    "note": "Ambiguous claim handled as property + unclear tone"
+  },
+  {
+    "claim_id": "10",
+    "claim": "I am not sure how this policy works but something happened to my car last week and it might be covered.",
+    "classification": {
+      "claim_type": "motor",
+      "tone": "calm",
+      "legal_action": "no"
+    }
+  }
+]
